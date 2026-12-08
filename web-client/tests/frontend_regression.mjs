@@ -294,3 +294,5 @@ const itemLayout=JSON.parse(fs.readFileSync(path.join(root,'content/classic-176/
 const styleSource=fs.readFileSync(path.join(root,'apps/web/src/style.css'),'utf8');
 if(itemLayout.count!==6||itemLayout.slotStep!==46||itemLayout.x!==280||itemLayout.y!==50||!styleSource.includes('.hud-itembar{display:block;top:349px'))throw new Error('item quickbar geometry does not match the imported Prguse#1 evidence');
 console.log('PASS production and calibration pages share the measured national item quickbar contract');
+
+await import('./map_movement_regression.mjs');

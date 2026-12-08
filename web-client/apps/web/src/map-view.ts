@@ -8,7 +8,8 @@ type Library={frames:Record<string,Frame>;empty:number[];missing:number[]};
 
 export async function createMapView(viewport:HTMLElement,status:HTMLOutputElement){
 const app=new Application();
-await app.init({width:800,height:600,background:0x080a08,antialias:false,preference:'webgl',roundPixels:true});
+// 保留已提交的颜色缓冲，避免浏览器合成画面时读取到呈现后已清空的画布。
+await app.init({width:800,height:600,background:0x080a08,antialias:false,preference:'webgl',roundPixels:true,preserveDrawingBuffer:true});
 viewport.appendChild(app.canvas);
 const frameBudget=new FrameBudget();
 frameBudget.attach(app.ticker);
@@ -97,7 +98,7 @@ async function render(){
   }
  }
  await Promise.all(jobs);
- if(mine!==generation){next.destroy({children:true});objects.destroy({children:true});return;}
+ if(mine!==generation||id!==mapId){next.destroy({children:true});objects.destroy({children:true});return;}
  if(current){app.stage.removeChild(current);current.destroy({children:true});}
  for(const sprite of mapSprites)sprite.destroy();
  mapSprites=objects.removeChildren().filter((sprite):sprite is Container=>Boolean(sprite)&&!sprite.destroyed);
@@ -105,14 +106,21 @@ async function render(){
  objects.destroy();
  current=next;animations=nextAnimations;app.stage.addChildAt(next,0);
  renderWindow={map:id,left,right,top,bottom};
- if(!cameraMotion)app.stage.position.set(400-cx*48,300-cy*32);
  status.textContent=`地图 ${id} · ${cx}, ${cy} · ${visible} 个图块 · ${unresolved} 个未解析引用`;
 }
 
-// Serialize scene commits so a fast character update cannot mutate Pixi's display tree concurrently.
-let renderTail:Promise<void>=Promise.resolve();
-const scheduleRender=()=>{const task=renderTail.then(render,render);renderTail=task.catch(()=>{});return task;};
+// 补图只交换场景内容；摄像机始终由移动时钟控制，异步加载不能把它拉回旧坐标。
+// 合并加载期间的请求，完成当前批次后只处理最新中心，避免连续行走积压旧场景。
+let renderRequested=false,renderTask:Promise<void>|undefined;
+function scheduleRender(){
+ renderRequested=true;
+ if(!renderTask)renderTask=Promise.resolve().then(async()=>{
+  while(renderRequested){renderRequested=false;await render();}
+ }).finally(()=>{renderTask=undefined;if(renderRequested)return scheduleRender();});
+ return renderTask;
+}
 
+app.stage.position.set(400-centerX*48,300-centerY*32);
 await scheduleRender();
 return {app,depth,frameBudget,get width(){return world.width;},get height(){return world.height;},get map(){return mapId;},
  get center(){return {x:centerX,y:centerY};},
@@ -132,7 +140,9 @@ return {app,depth,frameBudget,get width(){return world.width;},get height(){retu
   cameraMotion={fromX:app.stage.position.x,fromY:app.stage.position.y,toX:targetX,toY:targetY,start,duration};
   centerX=nextX;centerY=nextY;
   const window=renderWindow;
-  if(!window||window.map!==mapId||nextX<window.left+6||nextX>window.right-6||nextY<window.top+6||nextY>window.bottom-6)void scheduleRender();
+  // 800×600视口横向占约17格、纵向约19格，额外预留两格供下一步移动加载。
+  const horizontalGuard=Math.ceil(app.screen.width/48/2)+2,verticalGuard=Math.ceil(app.screen.height/32/2)+2;
+  if(!window||window.map!==mapId||nextX<window.left+horizontalGuard||nextX>window.right-horizontalGuard||nextY<window.top+verticalGuard||nextY>window.bottom-verticalGuard)void scheduleRender();
  },
  async setMap(id:string){
   if(!/^[A-Za-z0-9]{1,10}$/.test(id))throw new Error('地图编号无效');
