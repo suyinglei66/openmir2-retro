@@ -1,0 +1,15 @@
+[@main]
+#SAY
+欢迎来到本地雷霆三合一。\
+基础装备通过打怪获得，三件同名装备可升级，最高+10。\
+没有充值、赞助或会员入口。\
+<比奇/@bichon>   <盟重/@mongchon>\
+<关闭/@exit>
+
+[@bichon]
+#ACT
+MAPMOVE 0 330 270
+
+[@mongchon]
+#ACT
+MAPMOVE 3 330 330

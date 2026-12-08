@@ -1,0 +1,5 @@
+; 脚本 地图 X Y 名称 标记 外观 城堡 移动 时间
+retro-warrior 3 330 330 战士合成师 0 0 0 0 0
+retro-wizard 3 332 330 法师合成师 0 0 0 0 0
+retro-taoist 3 334 330 道士合成师 0 0 0 0 0
+retro-guide 3 336 330 玛法向导 0 0 0 0 0

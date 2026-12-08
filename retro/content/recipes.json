@@ -1,0 +1,2432 @@
+[
+  {
+    "job": "warrior",
+    "material": "怒斩",
+    "count": 3,
+    "result": "怒斩+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "怒斩+1",
+    "count": 3,
+    "result": "怒斩+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "怒斩+2",
+    "count": 3,
+    "result": "怒斩+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "怒斩+3",
+    "count": 3,
+    "result": "怒斩+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "怒斩+4",
+    "count": 3,
+    "result": "怒斩+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "怒斩+5",
+    "count": 3,
+    "result": "怒斩+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "怒斩+6",
+    "count": 3,
+    "result": "怒斩+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "怒斩+7",
+    "count": 3,
+    "result": "怒斩+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "怒斩+8",
+    "count": 3,
+    "result": "怒斩+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "怒斩+9",
+    "count": 3,
+    "result": "怒斩+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(男)",
+    "count": 3,
+    "result": "雷霆战甲(男)+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(男)+1",
+    "count": 3,
+    "result": "雷霆战甲(男)+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(男)+2",
+    "count": 3,
+    "result": "雷霆战甲(男)+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(男)+3",
+    "count": 3,
+    "result": "雷霆战甲(男)+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(男)+4",
+    "count": 3,
+    "result": "雷霆战甲(男)+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(男)+5",
+    "count": 3,
+    "result": "雷霆战甲(男)+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(男)+6",
+    "count": 3,
+    "result": "雷霆战甲(男)+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(男)+7",
+    "count": 3,
+    "result": "雷霆战甲(男)+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(男)+8",
+    "count": 3,
+    "result": "雷霆战甲(男)+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(男)+9",
+    "count": 3,
+    "result": "雷霆战甲(男)+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(女)",
+    "count": 3,
+    "result": "雷霆战甲(女)+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(女)+1",
+    "count": 3,
+    "result": "雷霆战甲(女)+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(女)+2",
+    "count": 3,
+    "result": "雷霆战甲(女)+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(女)+3",
+    "count": 3,
+    "result": "雷霆战甲(女)+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(女)+4",
+    "count": 3,
+    "result": "雷霆战甲(女)+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(女)+5",
+    "count": 3,
+    "result": "雷霆战甲(女)+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(女)+6",
+    "count": 3,
+    "result": "雷霆战甲(女)+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(女)+7",
+    "count": 3,
+    "result": "雷霆战甲(女)+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(女)+8",
+    "count": 3,
+    "result": "雷霆战甲(女)+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战甲(女)+9",
+    "count": 3,
+    "result": "雷霆战甲(女)+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "圣战头盔",
+    "count": 3,
+    "result": "圣战头盔+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "圣战头盔+1",
+    "count": 3,
+    "result": "圣战头盔+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "圣战头盔+2",
+    "count": 3,
+    "result": "圣战头盔+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "圣战头盔+3",
+    "count": 3,
+    "result": "圣战头盔+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "圣战头盔+4",
+    "count": 3,
+    "result": "圣战头盔+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "圣战头盔+5",
+    "count": 3,
+    "result": "圣战头盔+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "圣战头盔+6",
+    "count": 3,
+    "result": "圣战头盔+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "圣战头盔+7",
+    "count": 3,
+    "result": "圣战头盔+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "圣战头盔+8",
+    "count": 3,
+    "result": "圣战头盔+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "圣战头盔+9",
+    "count": 3,
+    "result": "圣战头盔+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆项链",
+    "count": 3,
+    "result": "雷霆项链+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆项链+1",
+    "count": 3,
+    "result": "雷霆项链+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆项链+2",
+    "count": 3,
+    "result": "雷霆项链+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆项链+3",
+    "count": 3,
+    "result": "雷霆项链+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆项链+4",
+    "count": 3,
+    "result": "雷霆项链+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆项链+5",
+    "count": 3,
+    "result": "雷霆项链+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆项链+6",
+    "count": 3,
+    "result": "雷霆项链+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆项链+7",
+    "count": 3,
+    "result": "雷霆项链+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆项链+8",
+    "count": 3,
+    "result": "雷霆项链+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆项链+9",
+    "count": 3,
+    "result": "雷霆项链+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆护腕",
+    "count": 3,
+    "result": "雷霆护腕+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆护腕+1",
+    "count": 3,
+    "result": "雷霆护腕+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆护腕+2",
+    "count": 3,
+    "result": "雷霆护腕+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆护腕+3",
+    "count": 3,
+    "result": "雷霆护腕+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆护腕+4",
+    "count": 3,
+    "result": "雷霆护腕+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆护腕+5",
+    "count": 3,
+    "result": "雷霆护腕+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆护腕+6",
+    "count": 3,
+    "result": "雷霆护腕+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆护腕+7",
+    "count": 3,
+    "result": "雷霆护腕+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆护腕+8",
+    "count": 3,
+    "result": "雷霆护腕+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆护腕+9",
+    "count": 3,
+    "result": "雷霆护腕+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战戒",
+    "count": 3,
+    "result": "雷霆战戒+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战戒+1",
+    "count": 3,
+    "result": "雷霆战戒+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战戒+2",
+    "count": 3,
+    "result": "雷霆战戒+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战戒+3",
+    "count": 3,
+    "result": "雷霆战戒+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战戒+4",
+    "count": 3,
+    "result": "雷霆战戒+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战戒+5",
+    "count": 3,
+    "result": "雷霆战戒+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战戒+6",
+    "count": 3,
+    "result": "雷霆战戒+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战戒+7",
+    "count": 3,
+    "result": "雷霆战戒+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战戒+8",
+    "count": 3,
+    "result": "雷霆战戒+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战戒+9",
+    "count": 3,
+    "result": "雷霆战戒+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆腰带",
+    "count": 3,
+    "result": "雷霆腰带+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆腰带+1",
+    "count": 3,
+    "result": "雷霆腰带+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆腰带+2",
+    "count": 3,
+    "result": "雷霆腰带+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆腰带+3",
+    "count": 3,
+    "result": "雷霆腰带+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆腰带+4",
+    "count": 3,
+    "result": "雷霆腰带+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆腰带+5",
+    "count": 3,
+    "result": "雷霆腰带+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆腰带+6",
+    "count": 3,
+    "result": "雷霆腰带+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆腰带+7",
+    "count": 3,
+    "result": "雷霆腰带+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆腰带+8",
+    "count": 3,
+    "result": "雷霆腰带+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆腰带+9",
+    "count": 3,
+    "result": "雷霆腰带+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战靴",
+    "count": 3,
+    "result": "雷霆战靴+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战靴+1",
+    "count": 3,
+    "result": "雷霆战靴+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战靴+2",
+    "count": 3,
+    "result": "雷霆战靴+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战靴+3",
+    "count": 3,
+    "result": "雷霆战靴+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战靴+4",
+    "count": 3,
+    "result": "雷霆战靴+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战靴+5",
+    "count": 3,
+    "result": "雷霆战靴+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战靴+6",
+    "count": 3,
+    "result": "雷霆战靴+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战靴+7",
+    "count": 3,
+    "result": "雷霆战靴+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战靴+8",
+    "count": 3,
+    "result": "雷霆战靴+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "warrior",
+    "material": "雷霆战靴+9",
+    "count": 3,
+    "result": "雷霆战靴+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "龙牙",
+    "count": 3,
+    "result": "龙牙+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "龙牙+1",
+    "count": 3,
+    "result": "龙牙+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "龙牙+2",
+    "count": 3,
+    "result": "龙牙+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "龙牙+3",
+    "count": 3,
+    "result": "龙牙+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "龙牙+4",
+    "count": 3,
+    "result": "龙牙+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "龙牙+5",
+    "count": 3,
+    "result": "龙牙+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "龙牙+6",
+    "count": 3,
+    "result": "龙牙+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "龙牙+7",
+    "count": 3,
+    "result": "龙牙+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "龙牙+8",
+    "count": 3,
+    "result": "龙牙+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "龙牙+9",
+    "count": 3,
+    "result": "龙牙+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(男)",
+    "count": 3,
+    "result": "烈焰魔衣(男)+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(男)+1",
+    "count": 3,
+    "result": "烈焰魔衣(男)+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(男)+2",
+    "count": 3,
+    "result": "烈焰魔衣(男)+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(男)+3",
+    "count": 3,
+    "result": "烈焰魔衣(男)+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(男)+4",
+    "count": 3,
+    "result": "烈焰魔衣(男)+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(男)+5",
+    "count": 3,
+    "result": "烈焰魔衣(男)+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(男)+6",
+    "count": 3,
+    "result": "烈焰魔衣(男)+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(男)+7",
+    "count": 3,
+    "result": "烈焰魔衣(男)+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(男)+8",
+    "count": 3,
+    "result": "烈焰魔衣(男)+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(男)+9",
+    "count": 3,
+    "result": "烈焰魔衣(男)+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(女)",
+    "count": 3,
+    "result": "烈焰魔衣(女)+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(女)+1",
+    "count": 3,
+    "result": "烈焰魔衣(女)+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(女)+2",
+    "count": 3,
+    "result": "烈焰魔衣(女)+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(女)+3",
+    "count": 3,
+    "result": "烈焰魔衣(女)+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(女)+4",
+    "count": 3,
+    "result": "烈焰魔衣(女)+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(女)+5",
+    "count": 3,
+    "result": "烈焰魔衣(女)+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(女)+6",
+    "count": 3,
+    "result": "烈焰魔衣(女)+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(女)+7",
+    "count": 3,
+    "result": "烈焰魔衣(女)+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(女)+8",
+    "count": 3,
+    "result": "烈焰魔衣(女)+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔衣(女)+9",
+    "count": 3,
+    "result": "烈焰魔衣(女)+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "法神头盔",
+    "count": 3,
+    "result": "法神头盔+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "法神头盔+1",
+    "count": 3,
+    "result": "法神头盔+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "法神头盔+2",
+    "count": 3,
+    "result": "法神头盔+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "法神头盔+3",
+    "count": 3,
+    "result": "法神头盔+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "法神头盔+4",
+    "count": 3,
+    "result": "法神头盔+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "法神头盔+5",
+    "count": 3,
+    "result": "法神头盔+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "法神头盔+6",
+    "count": 3,
+    "result": "法神头盔+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "法神头盔+7",
+    "count": 3,
+    "result": "法神头盔+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "法神头盔+8",
+    "count": 3,
+    "result": "法神头盔+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "法神头盔+9",
+    "count": 3,
+    "result": "法神头盔+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰项链",
+    "count": 3,
+    "result": "烈焰项链+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰项链+1",
+    "count": 3,
+    "result": "烈焰项链+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰项链+2",
+    "count": 3,
+    "result": "烈焰项链+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰项链+3",
+    "count": 3,
+    "result": "烈焰项链+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰项链+4",
+    "count": 3,
+    "result": "烈焰项链+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰项链+5",
+    "count": 3,
+    "result": "烈焰项链+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰项链+6",
+    "count": 3,
+    "result": "烈焰项链+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰项链+7",
+    "count": 3,
+    "result": "烈焰项链+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰项链+8",
+    "count": 3,
+    "result": "烈焰项链+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰项链+9",
+    "count": 3,
+    "result": "烈焰项链+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰护腕",
+    "count": 3,
+    "result": "烈焰护腕+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰护腕+1",
+    "count": 3,
+    "result": "烈焰护腕+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰护腕+2",
+    "count": 3,
+    "result": "烈焰护腕+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰护腕+3",
+    "count": 3,
+    "result": "烈焰护腕+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰护腕+4",
+    "count": 3,
+    "result": "烈焰护腕+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰护腕+5",
+    "count": 3,
+    "result": "烈焰护腕+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰护腕+6",
+    "count": 3,
+    "result": "烈焰护腕+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰护腕+7",
+    "count": 3,
+    "result": "烈焰护腕+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰护腕+8",
+    "count": 3,
+    "result": "烈焰护腕+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰护腕+9",
+    "count": 3,
+    "result": "烈焰护腕+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔戒",
+    "count": 3,
+    "result": "烈焰魔戒+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔戒+1",
+    "count": 3,
+    "result": "烈焰魔戒+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔戒+2",
+    "count": 3,
+    "result": "烈焰魔戒+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔戒+3",
+    "count": 3,
+    "result": "烈焰魔戒+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔戒+4",
+    "count": 3,
+    "result": "烈焰魔戒+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔戒+5",
+    "count": 3,
+    "result": "烈焰魔戒+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔戒+6",
+    "count": 3,
+    "result": "烈焰魔戒+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔戒+7",
+    "count": 3,
+    "result": "烈焰魔戒+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔戒+8",
+    "count": 3,
+    "result": "烈焰魔戒+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔戒+9",
+    "count": 3,
+    "result": "烈焰魔戒+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰腰带",
+    "count": 3,
+    "result": "烈焰腰带+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰腰带+1",
+    "count": 3,
+    "result": "烈焰腰带+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰腰带+2",
+    "count": 3,
+    "result": "烈焰腰带+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰腰带+3",
+    "count": 3,
+    "result": "烈焰腰带+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰腰带+4",
+    "count": 3,
+    "result": "烈焰腰带+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰腰带+5",
+    "count": 3,
+    "result": "烈焰腰带+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰腰带+6",
+    "count": 3,
+    "result": "烈焰腰带+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰腰带+7",
+    "count": 3,
+    "result": "烈焰腰带+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰腰带+8",
+    "count": 3,
+    "result": "烈焰腰带+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰腰带+9",
+    "count": 3,
+    "result": "烈焰腰带+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔靴",
+    "count": 3,
+    "result": "烈焰魔靴+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔靴+1",
+    "count": 3,
+    "result": "烈焰魔靴+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔靴+2",
+    "count": 3,
+    "result": "烈焰魔靴+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔靴+3",
+    "count": 3,
+    "result": "烈焰魔靴+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔靴+4",
+    "count": 3,
+    "result": "烈焰魔靴+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔靴+5",
+    "count": 3,
+    "result": "烈焰魔靴+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔靴+6",
+    "count": 3,
+    "result": "烈焰魔靴+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔靴+7",
+    "count": 3,
+    "result": "烈焰魔靴+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔靴+8",
+    "count": 3,
+    "result": "烈焰魔靴+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "wizard",
+    "material": "烈焰魔靴+9",
+    "count": 3,
+    "result": "烈焰魔靴+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "逍遥扇",
+    "count": 3,
+    "result": "逍遥扇+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "逍遥扇+1",
+    "count": 3,
+    "result": "逍遥扇+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "逍遥扇+2",
+    "count": 3,
+    "result": "逍遥扇+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "逍遥扇+3",
+    "count": 3,
+    "result": "逍遥扇+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "逍遥扇+4",
+    "count": 3,
+    "result": "逍遥扇+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "逍遥扇+5",
+    "count": 3,
+    "result": "逍遥扇+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "逍遥扇+6",
+    "count": 3,
+    "result": "逍遥扇+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "逍遥扇+7",
+    "count": 3,
+    "result": "逍遥扇+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "逍遥扇+8",
+    "count": 3,
+    "result": "逍遥扇+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "逍遥扇+9",
+    "count": 3,
+    "result": "逍遥扇+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(男)",
+    "count": 3,
+    "result": "光芒道袍(男)+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(男)+1",
+    "count": 3,
+    "result": "光芒道袍(男)+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(男)+2",
+    "count": 3,
+    "result": "光芒道袍(男)+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(男)+3",
+    "count": 3,
+    "result": "光芒道袍(男)+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(男)+4",
+    "count": 3,
+    "result": "光芒道袍(男)+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(男)+5",
+    "count": 3,
+    "result": "光芒道袍(男)+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(男)+6",
+    "count": 3,
+    "result": "光芒道袍(男)+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(男)+7",
+    "count": 3,
+    "result": "光芒道袍(男)+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(男)+8",
+    "count": 3,
+    "result": "光芒道袍(男)+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(男)+9",
+    "count": 3,
+    "result": "光芒道袍(男)+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(女)",
+    "count": 3,
+    "result": "光芒道袍(女)+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(女)+1",
+    "count": 3,
+    "result": "光芒道袍(女)+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(女)+2",
+    "count": 3,
+    "result": "光芒道袍(女)+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(女)+3",
+    "count": 3,
+    "result": "光芒道袍(女)+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(女)+4",
+    "count": 3,
+    "result": "光芒道袍(女)+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(女)+5",
+    "count": 3,
+    "result": "光芒道袍(女)+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(女)+6",
+    "count": 3,
+    "result": "光芒道袍(女)+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(女)+7",
+    "count": 3,
+    "result": "光芒道袍(女)+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(女)+8",
+    "count": 3,
+    "result": "光芒道袍(女)+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道袍(女)+9",
+    "count": 3,
+    "result": "光芒道袍(女)+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "天尊头盔",
+    "count": 3,
+    "result": "天尊头盔+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "天尊头盔+1",
+    "count": 3,
+    "result": "天尊头盔+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "天尊头盔+2",
+    "count": 3,
+    "result": "天尊头盔+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "天尊头盔+3",
+    "count": 3,
+    "result": "天尊头盔+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "天尊头盔+4",
+    "count": 3,
+    "result": "天尊头盔+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "天尊头盔+5",
+    "count": 3,
+    "result": "天尊头盔+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "天尊头盔+6",
+    "count": 3,
+    "result": "天尊头盔+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "天尊头盔+7",
+    "count": 3,
+    "result": "天尊头盔+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "天尊头盔+8",
+    "count": 3,
+    "result": "天尊头盔+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "天尊头盔+9",
+    "count": 3,
+    "result": "天尊头盔+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒项链",
+    "count": 3,
+    "result": "光芒项链+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒项链+1",
+    "count": 3,
+    "result": "光芒项链+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒项链+2",
+    "count": 3,
+    "result": "光芒项链+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒项链+3",
+    "count": 3,
+    "result": "光芒项链+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒项链+4",
+    "count": 3,
+    "result": "光芒项链+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒项链+5",
+    "count": 3,
+    "result": "光芒项链+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒项链+6",
+    "count": 3,
+    "result": "光芒项链+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒项链+7",
+    "count": 3,
+    "result": "光芒项链+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒项链+8",
+    "count": 3,
+    "result": "光芒项链+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒项链+9",
+    "count": 3,
+    "result": "光芒项链+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒护腕",
+    "count": 3,
+    "result": "光芒护腕+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒护腕+1",
+    "count": 3,
+    "result": "光芒护腕+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒护腕+2",
+    "count": 3,
+    "result": "光芒护腕+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒护腕+3",
+    "count": 3,
+    "result": "光芒护腕+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒护腕+4",
+    "count": 3,
+    "result": "光芒护腕+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒护腕+5",
+    "count": 3,
+    "result": "光芒护腕+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒护腕+6",
+    "count": 3,
+    "result": "光芒护腕+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒护腕+7",
+    "count": 3,
+    "result": "光芒护腕+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒护腕+8",
+    "count": 3,
+    "result": "光芒护腕+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒护腕+9",
+    "count": 3,
+    "result": "光芒护腕+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道戒",
+    "count": 3,
+    "result": "光芒道戒+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道戒+1",
+    "count": 3,
+    "result": "光芒道戒+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道戒+2",
+    "count": 3,
+    "result": "光芒道戒+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道戒+3",
+    "count": 3,
+    "result": "光芒道戒+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道戒+4",
+    "count": 3,
+    "result": "光芒道戒+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道戒+5",
+    "count": 3,
+    "result": "光芒道戒+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道戒+6",
+    "count": 3,
+    "result": "光芒道戒+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道戒+7",
+    "count": 3,
+    "result": "光芒道戒+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道戒+8",
+    "count": 3,
+    "result": "光芒道戒+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道戒+9",
+    "count": 3,
+    "result": "光芒道戒+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒腰带",
+    "count": 3,
+    "result": "光芒腰带+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒腰带+1",
+    "count": 3,
+    "result": "光芒腰带+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒腰带+2",
+    "count": 3,
+    "result": "光芒腰带+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒腰带+3",
+    "count": 3,
+    "result": "光芒腰带+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒腰带+4",
+    "count": 3,
+    "result": "光芒腰带+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒腰带+5",
+    "count": 3,
+    "result": "光芒腰带+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒腰带+6",
+    "count": 3,
+    "result": "光芒腰带+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒腰带+7",
+    "count": 3,
+    "result": "光芒腰带+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒腰带+8",
+    "count": 3,
+    "result": "光芒腰带+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒腰带+9",
+    "count": 3,
+    "result": "光芒腰带+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道靴",
+    "count": 3,
+    "result": "光芒道靴+1",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道靴+1",
+    "count": 3,
+    "result": "光芒道靴+2",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道靴+2",
+    "count": 3,
+    "result": "光芒道靴+3",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道靴+3",
+    "count": 3,
+    "result": "光芒道靴+4",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道靴+4",
+    "count": 3,
+    "result": "光芒道靴+5",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道靴+5",
+    "count": 3,
+    "result": "光芒道靴+6",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道靴+6",
+    "count": 3,
+    "result": "光芒道靴+7",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道靴+7",
+    "count": 3,
+    "result": "光芒道靴+8",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道靴+8",
+    "count": 3,
+    "result": "光芒道靴+9",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  },
+  {
+    "job": "taoist",
+    "material": "光芒道靴+9",
+    "count": 3,
+    "result": "光芒道靴+10",
+    "gold": 0,
+    "success_percent": 10,
+    "consume_on_failure": true
+  }
+]

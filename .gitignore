@@ -1,0 +1,15 @@
+# Build results and private local data
+**/bin/
+**/obj/
+**/__pycache__/
+**/node_modules/
+**/.runtime/
+**/dist/
+**/.env
+*.log
+.tools/
+downloads/
+upstream-data/
+web-client/assets/raw/
+web-client/assets/web/
+web-client/vendor/

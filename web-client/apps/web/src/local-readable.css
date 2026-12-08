@@ -1,0 +1,53 @@
+/* 缺少完整旧版HUD位图时使用可读的本地皮肤，保持800×600交互坐标。 */
+body.local-readable-ui #classic-hud .hud-main {
+  left: 0; top: 476px; width: 800px; height: 124px;
+  border-top: 2px solid #856a39; background: linear-gradient(#252019, #12110f); z-index: 0;
+}
+body.local-readable-ui #classic-hud [data-hud-name] { left: 16px; top: 12px; width: 140px; color: #f6d98d; }
+body.local-readable-ui #classic-hud [data-hud-job] { left: 16px; top: 36px; color: #cfbd91; }
+body.local-readable-ui #classic-hud [data-hud-hp] { left: 16px; top: 60px; width: 130px; color: #ff8585; }
+body.local-readable-ui #classic-hud [data-hud-hp]::before { content: '生命 '; }
+body.local-readable-ui #classic-hud [data-hud-mp] { left: 16px; top: 80px; width: 130px; color: #86b8ff; }
+body.local-readable-ui #classic-hud [data-hud-mp]::before { content: '魔法 '; }
+body.local-readable-ui #classic-hud [data-hud-exp] { left: 158px; top: 76px; width: 120px; color: #c1c4a1; }
+body.local-readable-ui #classic-hud [data-hud-exp]::before { content: '经验 '; }
+body.local-readable-ui #classic-hud [data-hud-gold] { left: 158px; top: 100px; width: 120px; color: #e6ce75; }
+body.local-readable-ui #classic-hud [data-hud-gold]::before { content: '金币 '; }
+body.local-readable-ui #classic-hud .hud-orb-well,
+body.local-readable-ui #classic-hud .hud-exp-track,
+body.local-readable-ui #classic-hud .hud-weight { display: none; }
+body.local-readable-ui #classic-hud .hud-skillbar { left: 8px; top: 447px; width: 306px; height: 30px; background: none; z-index: 2; }
+body.local-readable-ui #classic-hud .hud-slot { width: 35px; height: 35px; border: 1px solid #66583b; background: #171714; color: #c5b88c; }
+body.local-readable-ui #classic-hud .hud-chat { left: 290px; top: 482px; width: 500px; height: 90px; background: #11110fd9; border: 1px solid #51472e; z-index: 2; }
+body.local-readable-ui #classic-hud .hud-chat ol { height: 68px; margin: 4px; padding: 0 8px; overflow: auto; color: #d3c6a7; }
+body.local-readable-ui #classic-hud .hud-chat form { left: 0; top: 70px; width: 498px; height: 25px; display: flex; gap: 4px; align-items: center; padding: 0 3px; }
+body.local-readable-ui #classic-hud .hud-chat form label { display: flex; gap: 3px; margin: 0; font-size: 0; }
+body.local-readable-ui #classic-hud .hud-chat form label:last-of-type { flex: 1; }
+body.local-readable-ui #chat-target-wrap { display: none; }
+body.local-readable-ui #chat-input { width: 100%; height: 22px; border: 1px solid #655431; background: #181711; color: #f1e4c0; }
+body.local-readable-ui #chat-channel { width: 62px; height: 22px; background: #302a1a; color: #e4d3a1; }
+body.local-readable-ui #classic-hud .hud-chat form button { height: 22px; padding: 0 8px; border: 1px solid #6f5c35; background: #302819; color: #f3d797; }
+body.local-readable-ui .hud-window-buttons { position: absolute; left: 485px; top: 576px; display: flex; gap: 6px; }
+body.local-readable-ui .hud-window-buttons button { position: static; width: 54px; height: 22px; color: #f0d799; border: 1px solid #8b7344; background: #352b1b; }
+body.local-readable-ui #classic-window { border: 1px solid #a58a50; background: #191711f5 !important; }
+body.local-readable-ui #classic-window .classic-window-heading button { color: #e4ca91 !important; font-size: 12px; }
+.local-text-toggle { min-width: 44px; height: 28px; color: #dfca98 !important; background: #292419 !important; border: 1px solid #776439 !important; }
+.local-text-toggle[aria-pressed='true'] { color: #fff1bc !important; background: #685226 !important; border-color: #d0b16a !important; }
+body.classic-play .local-readable-window {
+  position: absolute; box-sizing: border-box; padding: 16px;
+  border: 2px solid #9b8048; background: #18160ff5; color: #e4d3a4;
+  overflow: auto; z-index: 30;
+}
+body.classic-play .local-readable-window #npc-text { white-space: pre-line; line-height: 1.6; }
+body.classic-play .local-readable-window #npc-options { display: flex; flex-wrap: wrap; gap: 8px; }
+body.classic-play .local-readable-window button {
+  position: static; min-width: 44px; padding: 5px 9px; height: auto;
+  border: 1px solid #927a47; background: #3a301f; color: #f3db99;
+}
+body.classic-play #classic-modal-layer .npc-dialog.local-readable-window {
+  width: 440px !important; height: 390px !important; padding: 16px !important;
+  background: #18160ff5 !important; overflow: auto;
+}
+body.classic-play #classic-modal-layer .npc-dialog.local-readable-window #close-dialogue {
+  position: static; width: auto; height: auto; color: #f3db99; font-size: 12px;
+}

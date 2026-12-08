@@ -1,0 +1,14 @@
+{
+  "tag": "v0.1.0",
+  "archive": "retro-resources-v0.1.0.zip",
+  "bytes": 179142714,
+  "sha256": "28339eb0a4fd598615d23f22dd1fce5f79af750c914b510bf52a6189bbfa73b4",
+  "files": 25157,
+  "url": "https://github.com/suyinglei66/openmir2-retro/releases/download/v0.1.0/retro-resources-v0.1.0.zip",
+  "sources": {
+    "engine": "https://github.com/DwBeta/OpenMir2",
+    "world": "DwBeta/MirServer@f38deae64c521a28f8e0d86f2bf24d4ba7c9ea5c",
+    "browser": "c2kaka/mir2@8687d2c817bc38d8c4f309e1861af9352ed28aaf",
+    "candidateGraphics": "Zombieliu/mir2@45871e4870359b77a3a5af6dbe38c532ceaee6d5"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "recipes": 270,
+  "new_items": 270,
+  "equipment_families": 27,
+  "max_grade": 10,
+  "gold_cost": 0,
+  "success_percent": 10,
+  "consume_on_failure": true,
+  "client_verified": false,
+  "status": "server_mod_development"
+}
